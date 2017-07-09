@@ -40,11 +40,36 @@
 |Ⅰ|[\u2160-\u2169]|没有0|
 |❶|[\u2776-\u277e]|⓿是\u24FF|
 |㈠|[\u3220-\u3229]|没有0|
-|1⁰|[\u2070-\u2079|上标数字0~9|
-|1₁|\u2080-\u2089|下标数字0~9|
+|1⁰|[\u2070-\u2079]|上标数字0~9|
+|1₁|[\u2080-\u2089]|下标数字0~9|
 
 以上只是常用数字区间，中国人能看懂的数字区间为：
 <br>[0-9\u2460-\u249B\u24EA-\u24FF\u2150-\u218F\u2776-\u277e\u3220-\u3229\uff10-\uff19\u2070-\u2079\u2080-\u2089\u24ea\u24ff零壹贰叁肆伍陆柒捌玖〇一二三四五六七八九]
+
+*******
+## 各种Emoji表情的范围
+
+这个说起来都是泪啊，小日本整什么emoji嘛，单字节的，双字节的，单字节+控制符的，甚至四字节的
+
+在参考了<br>
+1、[android 输入框EditText禁止输入Emoji表情符](http://blog.csdn.net/elsdnwn/article/details/45390771)<br>
+2、[Android中过滤Emoji表情 完整版](http://www.coder4.com/archives/4729?utm_source=tuicool&utm_medium=referral)<br>
+3、[Emoji Unicode Tables](http://apps.timwhitlock.info/emoji/tables/unicode)<br>
+4、[Tieba Emoji](https://greasyfork.org/zh-CN/scripts/14418-tieba-emoji)<br>
+5、[ZR贴吧营销综合发帖机](http://www.fivetb.com/archives/17)<br>
+等等东西后，有个了还算靠谱的过滤区间
+
+因为实际上绝大部分emoji表情都在第一矩阵平面，所以实际上表情编码在贴吧里会是替代编码
+比如😁的Unicode实际是\U+1F601但你在管理器里看是\uD83D\uDE01，
+也就是说，其实你过滤\uD83D和\uD83C就可以了
+
+
+|范围|区间名称|备注|
+|------|------|-------|
+|[\uD83D][[\uDE01-\uDE4F]]|表情符|😁|
+|[\u2702-\u27B0]|装饰符|✂|
+|[\uD83D][[\uDEC0-\uDE80]|交通标识|🚌|
+（未完待续）
 
 *******
 
