@@ -1,3 +1,5 @@
+2023-10-03：复制黏贴自原作者[wiki](https://github.com/xfgryujk/TiebaManager/wiki)
+
 目录
 =========
 
